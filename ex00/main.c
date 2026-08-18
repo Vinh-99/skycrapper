@@ -27,6 +27,7 @@ int	main(int argc, char *argv[])
 			print_grid(ar_sky, 4, 4);
 		else
 			write (1, "Error\n", 6);
+		free(ar_sky);
 		free(borders);
 	}
 	else
